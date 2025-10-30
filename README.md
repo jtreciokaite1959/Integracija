@@ -1,0 +1,2 @@
+# Integracija
+Dirbtinio intelekto vingrybės
